@@ -3,6 +3,8 @@
 A simulated pick-and-place cell. For each part it chooses the suction cups,
 switches the vacuum on, and lifts only when the measured vacuum is high enough.
 
+## simulation demo 
+<video controls src="screen-capture (2).webm" title="simulation"></video>
 ## Run (only Docker needed)
     docker build -t vacuum-cell .
     docker run --rm -p 8000:8000 vacuum-cell
