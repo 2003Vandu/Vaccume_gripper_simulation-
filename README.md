@@ -4,7 +4,8 @@ A simulated pick-and-place cell. For each part it chooses the suction cups,
 switches the vacuum on, and lifts only when the measured vacuum is high enough.
 
 ## simulation demo
-<video controls src="screen-capture (2).mp4" title="Title"></video>
+## simulation demo
+[Watch simulation recording (screen-capture (2).mp4)](https://github.com/2003Vandu/Vaccume_gripper_simulation-/blob/main/screen-capture%20(2).mp4)
 
 ## Run (only Docker needed)
     docker build -t vacuum-cell .
